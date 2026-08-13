@@ -60,10 +60,13 @@ Atividade Prática - primeiro banco de dados:
 > visualização e confirmação da tabela:
 ![alt text](image-2.png)
 
-> criação das colunas
+> criação das colunas:
 ![alt text](image-3.png)
 ![alt text](image-4.png)
 ![alt text](<Captura de tela 2026-08-13 104846.png>)
 
->visualização final da tabela
+>visualização final da tabela:
 ![alt text](image-5.png)
+
+>codigo e tabelas completas:
+![alt text](image-6.png)
