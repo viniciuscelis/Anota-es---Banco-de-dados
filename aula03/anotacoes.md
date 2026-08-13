@@ -62,8 +62,11 @@ Atividade Prática - primeiro banco de dados:
 
 > criação das colunas:
 ![alt text](image-3.png)
+Japão na verdade possui 38,7 milhões
+
 ![alt text](image-4.png)
 ![alt text](<Captura de tela 2026-08-13 104846.png>)
+São paulo não está na imagem pois esqueci de coloca-lo neste momento, foi adicionado posteriormente ao fim da tabela
 
 >visualização final da tabela:
 ![alt text](image-5.png)
