@@ -26,12 +26,12 @@ Após modelar iremos executar as etapas de criação e inserção de dados
 
 Para criar a primeira tabela, usamos os comandos:
 ```sql
-CREATE TABLE produtos(
+"CREATE TABLE produtos(
     id  INT GENERATED ALWAYS AS IDENTITY PRIMARY KEY,
     nome  VARCHAR(100) NOT NULL,
     valor NUMERIC(10,2) NOT NULL,
     estoque INT NOT NULL DEFAULT 0
-);
+);"
 ```
 
 ---
